@@ -28,7 +28,9 @@ Here are some ideas to get you started:
 
 [![Tokens Stats](https://tokens.ci/api/embed/wray-lee/svg?color=pink&compact=1&today=1&rank=percent&tokens=compact&cost=compact)](https://tokens.ci/u/wray-lee)
 
-[![Harlok's WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=wray)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=wray-lee&exclude_repo=wray-lee.github.io,wray-lee&layout=donut)](https://github.com/anuraghazra/github-readme-stats) 
+
+<!-- [![Harlok's WakaTime stats](https://github-stats-extended.vercel.app/api/wakatime?username=wray)](https://github.com/anuraghazra/github-readme-stats) -->
 
 > Last week time
 
@@ -46,7 +48,6 @@ JSON         6 hrs 30 mins         █▓░░░░░░░░░░░░░
 
 <p align="center"><a href=#><img src="image/contributions.svg"></a></p>
 
-<!-- [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=wray-lee&exclude_repo=wray-lee.github.io,wray-lee&layout=donut)](https://github.com/anuraghazra/github-readme-stats) -->
 
 
 
