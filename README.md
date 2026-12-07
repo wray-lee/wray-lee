@@ -37,11 +37,11 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-Other             42 hrs 5 mins         ██████▓░░░░░░░░░░░░░░░░░░   27.27 %
-Python            38 hrs 37 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.02 %
-Markdown          33 hrs 50 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.92 %
-Text              10 hrs 59 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   07.12 %
-Bash              5 hrs 59 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 %
+Python             37 hrs 38 mins        ██████░░░░░░░░░░░░░░░░░░░   23.86 %
+Markdown           37 hrs 19 mins        ██████░░░░░░░░░░░░░░░░░░░   23.66 %
+Other              36 hrs 45 mins        █████▓░░░░░░░░░░░░░░░░░░░   23.30 %
+Text               11 hrs 28 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   07.28 %
+Lean4              6 hrs 56 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 %
 ```
 
 <!--END_SECTION:waka-->
